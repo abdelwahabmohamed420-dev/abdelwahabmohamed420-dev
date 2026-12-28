@@ -20,12 +20,12 @@ Graphic designer and video editor, 5+ years with clients in Egypt and the Gulf �
 
 <div dir="rtl">
 
-- 🌐 **الموقع · Website** — [roya-mosamem.surge.sh](https://roya-mosamem.surge.sh)
-- 🎨 **بيهانس · Behance** — [behance.net/mohamedtalaatamin](https://www.behance.net/mohamedtalaatamin)
-- ▶️ **يوتيوب · YouTube** — [youtube.com/@MohamedTalaat-win](https://www.youtube.com/@MohamedTalaat-win)
-- 💼 **لينكدإن · LinkedIn** — [Mohamed Abd Elwahab](https://www.linkedin.com/in/mohamed-abd-elwahab-2935b524b/)
-- 📘 **فيسبوك · Facebook** — [رؤية مصمم](https://www.facebook.com/share/1KQhFyzKXn/)
-- ✉️ **الإيميل · Email** — abdelwahabmohamed420@gmail.com
+- 🌐 **الموقع** — [roya-mosamem.surge.sh](https://roya-mosamem.surge.sh)
+- 🎨 **بيهانس** — [behance.net/mohamedtalaatamin](https://www.behance.net/mohamedtalaatamin)
+- ▶️ **يوتيوب** — [youtube.com/@MohamedTalaat-win](https://www.youtube.com/@MohamedTalaat-win)
+- 💼 **لينكدإن** — [Mohamed Abd Elwahab](https://www.linkedin.com/in/mohamed-abd-elwahab-2935b524b/)
+- 📘 **فيسبوك** — [رؤية مصمم](https://www.facebook.com/share/1KQhFyzKXn/)
+- ✉️ **الإيميل** — abdelwahabmohamed420@gmail.com
 
 </div>
 
