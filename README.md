@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center">محمد طلعت</h1>
 
-<!--
-**abdelwahabmohamed420-dev/abdelwahabmohamed420-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><b>مصمم جرافيك · Graphic Designer · Video Editor</b></p>
 
-Here are some ideas to get you started:
+<div dir="rtl">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+مصمم جرافيك بخبرة أكثر من 5 سنوات في الهوية البصرية والحملات الإعلانية وتصميمات السوشيال ميديا والمونتاج. أحوّل فكرة المشروع إلى تصميم واضح يفضل في الذاكرة: لوجو وهوية كاملة، بوسترات وإعلانات، وفيديوهات موشن.
+
+</div>
+
+Graphic designer and video editor, 5+ years with clients in Egypt and the Gulf — brand identity, social campaigns, print and motion graphics.
+
+---
+
+### أعمال مختارة · Selected work
+
+**[← التصميمات كاملة في ريبو البورتفوليو](https://github.com/abdelwahabmohamed420-dev/portfolio)**
+
+| | |
+|:--|:--|
+| 🌐 **الموقع · Website** | [roya-mosamem.surge.sh](https://roya-mosamem.surge.sh) |
+| 🎨 **Behance** | [behance.net/mohamedtalaatamin](https://www.behance.net/mohamedtalaatamin) |
+| ▶️ **YouTube** | [youtube.com/@MohamedTalaat-win](https://www.youtube.com/@MohamedTalaat-win) |
+| 💼 **LinkedIn** | [Mohamed Abd Elwahab](https://www.linkedin.com/in/mohamed-abd-elwahab-2935b524b/) |
+| 📘 **فيسبوك · Facebook** | [رؤية مصمم](https://www.facebook.com/share/1KQhFyzKXn/) |
+| ✉️ **Email** | abdelwahabmohamed420@gmail.com |
+
+---
+
+<p align="center"><i>رؤية مصمم — Roya Mosamem</i></p>
