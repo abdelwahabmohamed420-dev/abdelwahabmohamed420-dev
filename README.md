@@ -24,7 +24,7 @@ Graphic designer and video editor, 5+ years with clients in Egypt and the Gulf �
 - 🎨 **بيهانس** — [behance.net/mohamedtalaatamin](https://www.behance.net/mohamedtalaatamin)
 - ▶️ **يوتيوب** — [youtube.com/@MohamedTalaat-win](https://www.youtube.com/@MohamedTalaat-win)
 - 💼 **لينكدإن** — [Mohamed Abd Elwahab](https://www.linkedin.com/in/mohamed-abd-elwahab-2935b524b/)
-- 📘 **فيسبوك** — [رؤية مصمم](https://www.facebook.com/share/1KQhFyzKXn/)
+- 📘 **فيسبوك** — [رؤية مصمم](https://www.facebook.com/profile.php?id=61576628966611)
 - ✉️ **الإيميل** — abdelwahabmohamed420@gmail.com
 
 </div>
